@@ -1,0 +1,1179 @@
+Act as a senior game developer, game architect, JavaScript engineer, Phaser 3 specialist, UI/UX designer, 2.5D game artist, mobile game optimisation expert, and quality assurance engineer.
+
+Your task is to design and develop a polished, immersive, browser-based Christmas gaming platform called:
+
+CHRISTMAS WONDERLAND – THE ULTIMATE CHRISTMAS GAMES ARCADE
+
+This must be a functional gaming experience, not merely a static website, landing page, or collection of decorative game cards.
+
+The final product should feel like a professionally developed Christmas-themed casual gaming arcade that players can enjoy on Android phones, tablets, laptops, and desktop computers.
+
+Think of it as a magical Christmas gaming destination where players can enter a festive world, explore different attractions, play exciting mini-games, earn rewards, unlock achievements, and return to improve their scores.
+
+---
+
+2. PRODUCT VISION
+
+Christmas Wonderland is a single-player Christmas gaming arcade featuring four independent but interconnected mini-games.
+
+The platform should appeal to:
+
+- Children and younger players.
+- Teenagers.
+- Young adults.
+- Adults who enjoy casual games.
+- Families looking for festive entertainment.
+- Casual and competitive players.
+
+The gameplay should be easy to understand, visually engaging, rewarding, and enjoyable across different age groups.
+
+The platform must combine four different gaming experiences:
+
+1. Santa's Christmas Run – Endless Runner.
+2. Christmas Puzzle Quest – Match-Three Puzzle.
+3. Snowball Showdown – Arcade Action.
+4. Santa's Gift Delivery – Time-Based Delivery and Navigation.
+
+Each game must have its own gameplay mechanics, interface, scoring system, difficulty progression, and replay value.
+
+However, all four games must belong to one unified Christmas Wonderland experience.
+
+---
+
+3. PLATFORM AND TECHNOLOGY REQUIREMENTS
+
+Develop the platform as a browser-based web application.
+
+Supported devices
+
+- Android smartphones.
+- Android tablets.
+- Desktop computers.
+- Laptops.
+
+Technology stack
+
+Use the following technologies:
+
+- HTML5.
+- CSS3.
+- JavaScript.
+- Phaser 3 as the primary 2D/2.5D game engine.
+- Vite for the development environment and build process, where supported.
+- LocalStorage or IndexedDB for saving local player progress and settings.
+
+Use a consistent technology stack throughout the project.
+
+Do not introduce Three.js or another game engine unnecessarily.
+
+Important restrictions
+
+- Use free tools, libraries, frameworks, and assets only.
+- Do not introduce paid APIs.
+- Do not require a paid backend.
+- Do not require user registration.
+- Do not require subscriptions.
+- Do not require a database server.
+- Do not require online multiplayer in the initial version.
+- Do not introduce unnecessary external dependencies.
+
+The application should work without a backend.
+
+Where possible, assets should be locally bundled to reduce dependence on external services.
+
+---
+
+4. VISUAL IDENTITY AND CREATIVE DIRECTION
+
+The visual quality of Christmas Wonderland is extremely important.
+
+I do not want a generic website with Christmas colours and ordinary rectangular game cards.
+
+I want a premium-looking, visually immersive Christmas gaming world.
+
+Overall art direction
+
+Use a high-quality cartoon-style 2.5D visual direction.
+
+The visual experience should combine:
+
+- Isometric environments.
+- Layered scenery.
+- Depth and perspective.
+- Soft shadows.
+- Ambient lighting.
+- Animated environmental elements.
+- Beautiful Christmas decorations.
+- Detailed cartoon characters.
+- Rich environmental textures.
+- Smooth transitions.
+- Subtle particle effects.
+
+The graphics should feel like a polished casual mobile game rather than a basic HTML game.
+
+Christmas colour palette
+
+Use a coordinated Christmas palette:
+
+- Deep Christmas green.
+- Rich festive red.
+- Snow white.
+- Warm golden yellow.
+- Ice blue.
+- Soft cream.
+- Subtle silver accents.
+
+Use colours consistently across the lobby, menus, game interfaces, buttons, rewards, and game environments.
+
+Avoid excessive visual clutter, overly bright colours, and inconsistent design styles.
+
+Environmental effects
+
+Where technically appropriate, include:
+
+- Falling snow.
+- Floating snow particles.
+- Twinkling Christmas lights.
+- Glowing decorations.
+- Animated stars.
+- Gentle environmental movement.
+- Soft shadows.
+- Snow-covered surfaces.
+- Festive background music.
+- Interactive visual feedback.
+
+Ensure visual effects do not negatively affect mobile performance.
+
+---
+
+5. THE CHRISTMAS WONDERLAND WORLD
+
+The central experience should be a magical Christmas village.
+
+Imagine a beautiful snow-covered Christmas village at night, illuminated by warm golden lights.
+
+The environment should contain:
+
+- A large decorated Christmas tree.
+- Snow-covered houses.
+- Christmas lights.
+- Festive decorations.
+- Candy-cane decorations.
+- Snow-covered pathways.
+- Gift boxes.
+- Reindeer decorations.
+- Santa-themed environmental elements.
+- A beautiful winter sky.
+- Falling snow.
+- Warm glowing windows.
+
+The central Christmas village serves as the arcade lobby.
+
+The four games should be represented as different attractions within this world.
+
+Players should be able to explore or select the four attractions through attractive, clearly identifiable interactive game cards or environmental portals.
+
+Each game should have a unique visual identity while maintaining the same overall Christmas Wonderland design language.
+
+---
+
+6. MAIN APPLICATION SCREENS
+
+Develop the following screens.
+
+A. Loading Screen
+
+Create a beautiful Christmas-themed loading screen.
+
+Include:
+
+- Christmas Wonderland branding.
+- A festive animated loading indicator.
+- Subtle snowfall.
+- A Christmas-themed background.
+- Smooth loading transitions.
+
+The loading screen should not remain indefinitely.
+
+Show actual loading progress where possible.
+
+B. Welcome Screen / Main Menu
+
+Create an attractive welcome screen featuring:
+
+- Christmas Wonderland title.
+- A magical Christmas village background.
+- A prominent PLAY button.
+- A SETTINGS button.
+- An INSTRUCTIONS or HOW TO PLAY button.
+- A sound toggle.
+- A player progress indicator.
+
+The main menu should immediately communicate that this is a Christmas gaming arcade.
+
+Make the PLAY button visually prominent.
+
+C. Christmas Wonderland Lobby
+
+This is the heart of the application.
+
+Create a beautiful central Christmas village that acts as the main gaming hub.
+
+Display the four game attractions:
+
+1. Santa's Christmas Run.
+2. Christmas Puzzle Quest.
+3. Snowball Showdown.
+4. Santa's Gift Delivery.
+
+Each attraction must have:
+
+- Its own artwork or visual representation.
+- Game title.
+- Short description.
+- Play button.
+- Game-specific icon.
+- Appropriate visual animation or interaction.
+
+The lobby should also display:
+
+- Player's total presents.
+- Total games played.
+- Best scores or records.
+- Achievements.
+- Settings access.
+- Sound controls.
+- Navigation back to the main menu.
+
+The lobby must be responsive and easy to navigate on small screens.
+
+D. Game Instructions Screen
+
+Before a player starts a game for the first time, provide a clear instructions screen.
+
+Explain:
+
+- The objective.
+- Controls.
+- How to earn points.
+- How to win or complete a session.
+- Available power-ups.
+- Any important gameplay rules.
+
+Instructions should be short, visual, and easy to understand.
+
+E. Settings Screen
+
+Include functional settings for:
+
+- Music ON/OFF.
+- Sound effects ON/OFF.
+- Music volume.
+- Sound effects volume.
+- Graphics quality where appropriate.
+- Vibration toggle where supported.
+- Reset local game progress, with confirmation.
+
+Settings must be saved locally.
+
+---
+
+7. GAME ONE: SANTA'S CHRISTMAS RUN
+
+Game category
+
+Endless runner.
+
+Concept
+
+Players control Santa Claus as he runs through a magical snow-covered Christmas village.
+
+Santa must avoid obstacles, collect presents, and travel as far as possible.
+
+The game should be fast-paced, fun, and increasingly challenging.
+
+Environment
+
+Create a beautiful 2.5D Christmas environment featuring:
+
+- Snow-covered village roads.
+- Christmas trees.
+- Festive houses.
+- Snowmen.
+- Christmas decorations.
+- Gift boxes.
+- Wooden fences.
+- Snow-covered obstacles.
+- Decorative street lights.
+
+Use a forward-moving camera or convincing depth illusion.
+
+Player character
+
+Santa Claus should be the main playable character.
+
+Give Santa:
+
+- Smooth running animation.
+- Jumping animation.
+- Sliding or ducking animation.
+- Collision feedback.
+- A clear and appealing cartoon appearance.
+
+Gameplay mechanics
+
+Players should be able to:
+
+1. Move left.
+2. Move right.
+3. Jump.
+4. Slide or duck.
+5. Collect presents.
+6. Avoid obstacles.
+7. Use power-ups.
+
+Obstacles
+
+Include different obstacles such as:
+
+- Snowmen.
+- Snow-covered logs.
+- Wooden crates.
+- Ice blocks.
+- Snowdrifts.
+- Christmas decorations.
+
+Obstacles should be varied and placed fairly.
+
+Collectibles
+
+Include:
+
+- Christmas presents.
+- Golden presents.
+- Special Christmas stars.
+
+Power-ups
+
+Include:
+
+- Present Magnet: attracts nearby presents.
+- Shield: protects Santa from one collision.
+- Speed Boost: temporarily increases movement speed.
+- Double Presents: doubles collectible rewards for a limited time.
+
+Scoring
+
+Award points based on:
+
+- Distance travelled.
+- Presents collected.
+- Special collectibles.
+- Successful gameplay milestones.
+
+Difficulty progression
+
+Gradually increase:
+
+- Running speed.
+- Obstacle frequency.
+- Obstacle combinations.
+- Gameplay complexity.
+
+Do not make the game impossibly difficult.
+
+Game ending
+
+The game ends when Santa collides with an obstacle without protection.
+
+Display:
+
+- Final score.
+- Distance travelled.
+- Presents collected.
+- Best score.
+- Play Again button.
+- Return to Lobby button.
+
+The game should be fully playable on touchscreens and keyboards.
+
+---
+
+8. GAME TWO: CHRISTMAS PUZZLE QUEST
+
+Game category
+
+Match-three puzzle.
+
+Concept
+
+Create a colourful Christmas-themed match-three puzzle game.
+
+Players match three or more identical Christmas objects horizontally or vertically to clear them from the board.
+
+The objective is to complete level objectives within a limited number of moves.
+
+Visual design
+
+Use attractive, colourful, clearly distinguishable Christmas objects:
+
+- Red Christmas ornaments.
+- Green Christmas ornaments.
+- Blue snowflakes.
+- Yellow stars.
+- Candy canes.
+- Christmas presents.
+
+Objects must be visually appealing and easy to recognise.
+
+Board design
+
+Create a responsive puzzle board.
+
+The board should:
+
+- Fit mobile screens.
+- Maintain appropriate spacing.
+- Support touch interaction.
+- Support mouse interaction.
+- Animate object swapping.
+- Animate matching and clearing.
+- Refill cleared spaces.
+- Generate new objects.
+
+Gameplay mechanics
+
+Players should:
+
+1. Select an object.
+2. Select an adjacent object.
+3. Swap their positions.
+4. Create a match of three or more identical objects.
+5. Earn points.
+6. Complete the level objective.
+
+Invalid swaps should return to their original positions.
+
+Matching combinations should produce satisfying animations and visual feedback.
+
+Special combinations
+
+Include special pieces where technically feasible:
+
+- Four-piece match: creates a line-clearing special.
+- Five-piece match: creates a powerful colour-clearing special.
+- T-shaped or L-shaped match: creates an area-clearing special.
+
+Level objectives
+
+Include objectives such as:
+
+- Collect 20 red ornaments.
+- Clear 15 snowflakes.
+- Collect 10 presents.
+- Reach a target score.
+
+Difficulty progression
+
+Create multiple levels with increasing difficulty.
+
+Vary:
+
+- Number of moves.
+- Target score.
+- Required collectibles.
+- Board layout.
+- Special obstacles where appropriate.
+
+Rewards
+
+Award:
+
+- Presents.
+- Stars.
+- Level completion bonuses.
+
+End-of-level screen
+
+Display:
+
+- Level completed.
+- Score.
+- Stars earned.
+- Rewards.
+- Next Level button.
+- Replay button.
+- Return to Lobby button.
+
+If the player fails, offer a retry option.
+
+The game must have actual matching logic, not merely a visual puzzle board.
+
+---
+
+9. GAME THREE: SNOWBALL SHOWDOWN
+
+Game category
+
+Arcade action / snowball battle.
+
+Concept
+
+Create a fun, exciting snowball battle game in which the player competes against computer-controlled opponents.
+
+The player must throw snowballs, dodge incoming snowballs, and survive or defeat opponents.
+
+The game should be energetic, humorous, and suitable for casual players.
+
+Environment
+
+Create a beautiful winter battle arena featuring:
+
+- Snow-covered ground.
+- Snow forts.
+- Snowmen.
+- Christmas trees.
+- Wooden barriers.
+- Festive decorations.
+- Snow-covered objects.
+
+Use a 2.5D or isometric-inspired environment.
+
+Characters
+
+Create:
+
+- One playable character.
+- Several computer-controlled opponents.
+
+Characters should have distinct appearances and animations.
+
+Gameplay mechanics
+
+The player should be able to:
+
+- Move around the arena.
+- Aim at opponents.
+- Throw snowballs.
+- Dodge incoming snowballs.
+- Use cover.
+- Collect special power-ups.
+
+Controls
+
+On mobile:
+
+- Virtual movement joystick or intuitive directional controls.
+- Dedicated throw button.
+- Optional dodge button.
+
+On desktop:
+
+- WASD or arrow keys for movement.
+- Mouse aiming.
+- Mouse click or keyboard key for throwing.
+- Spacebar for dodge where appropriate.
+
+Opponents
+
+Create computer-controlled opponents with basic artificial intelligence.
+
+They should:
+
+- Move around the arena.
+- Attempt to target the player.
+- Throw snowballs.
+- Avoid obstacles.
+- Respond to the player's position.
+
+Opponent difficulty should increase gradually.
+
+Power-ups
+
+Include:
+
+- Rapid Fire.
+- Snow Shield.
+- Triple Snowball.
+- Speed Boost.
+
+Game modes
+
+For the initial version, create a single-player survival or score-based mode.
+
+The player should aim to:
+
+- Defeat as many opponents as possible.
+- Avoid being hit.
+- Earn points.
+- Beat their best score.
+
+Additional game modes can be considered later.
+
+Scoring
+
+Award points for:
+
+- Successful hits.
+- Opponent eliminations.
+- Survival time.
+- Special achievements.
+
+End-of-game screen
+
+Display:
+
+- Final score.
+- Opponents defeated.
+- Survival time.
+- Best score.
+- Play Again.
+- Return to Lobby.
+
+The snowball battle must be a real playable game, not an animated demonstration.
+
+---
+
+10. GAME FOUR: SANTA'S GIFT DELIVERY
+
+Game category
+
+Time-based navigation, collection, and delivery.
+
+Concept
+
+Players take control of Santa Claus as he travels through a snowy Christmas village delivering presents to different houses.
+
+The objective is to collect gifts, identify the correct destinations, and complete deliveries before time runs out.
+
+This game should combine navigation, planning, time pressure, and light strategy.
+
+Environment
+
+Create a beautiful 2.5D Christmas village with:
+
+- Snow-covered houses.
+- Roads and pathways.
+- Christmas trees.
+- Street lights.
+- Gift collection points.
+- Decorative bridges.
+- Snow-covered obstacles.
+- Festive landmarks.
+
+Gameplay mechanics
+
+Players must:
+
+1. Navigate the village.
+2. Collect presents.
+3. Identify delivery destinations.
+4. Travel to the correct houses.
+5. Deliver the presents.
+6. Complete as many successful deliveries as possible before the timer expires.
+
+Delivery system
+
+Each house should have a visible delivery indicator.
+
+The player should be able to identify:
+
+- The target house.
+- The required gift.
+- The delivery status.
+
+Correct deliveries should trigger satisfying animations and reward feedback.
+
+Incorrect deliveries should not be rewarded.
+
+Challenges
+
+Introduce:
+
+- Time limits.
+- Road obstacles.
+- Longer delivery routes.
+- Multiple delivery requests.
+- Increasing delivery difficulty.
+
+Power-ups
+
+Include:
+
+- Speed Boost.
+- Time Extension.
+- Present Magnet.
+- Route Hint.
+
+Scoring
+
+Award points based on:
+
+- Successful deliveries.
+- Time remaining.
+- Correct gift selection.
+- Consecutive successful deliveries.
+
+End-of-game screen
+
+Display:
+
+- Number of deliveries completed.
+- Gifts delivered.
+- Final score.
+- Best score.
+- Play Again.
+- Return to Lobby.
+
+The game must be functional and playable on both mobile and desktop.
+
+---
+
+11. SHARED REWARD AND PROGRESSION SYSTEM
+
+Create a shared reward system across all four games.
+
+Present currency
+
+Players earn presents by playing games.
+
+Presents should be awarded based on:
+
+- Game performance.
+- Level completion.
+- Distance milestones.
+- Successful deliveries.
+- Opponents defeated.
+- Daily or session challenges where practical.
+
+The reward system must prevent obvious duplicate or unintended reward exploits.
+
+Shared player profile
+
+Create a simple local player profile.
+
+It should track:
+
+- Total presents.
+- Games played.
+- Total play sessions.
+- Best score in each game.
+- Total achievements.
+- Levels completed.
+- Overall progress.
+
+No registration or account is required.
+
+Achievements
+
+Include achievements such as:
+
+- First Christmas Adventure.
+- Present Collector.
+- Puzzle Master.
+- Snowball Champion.
+- Master Delivery Elf.
+- Santa's Favourite.
+- Christmas Wonderland Explorer.
+
+Each achievement should have:
+
+- Name.
+- Description.
+- Unlock condition.
+- Reward.
+
+Character customisation
+
+Where practical, allow players to unlock cosmetic items using presents.
+
+Examples:
+
+- Santa hat variations.
+- Festive scarves.
+- Winter accessories.
+- Character colour variations.
+
+Cosmetic items should not provide unfair gameplay advantages.
+
+---
+
+12. AUDIO AND SOUND DESIGN
+
+Create a festive audio experience.
+
+Include:
+
+- Christmas-themed background music.
+- Button interaction sounds.
+- Game start sounds.
+- Collectible sounds.
+- Reward sounds.
+- Achievement sounds.
+- Collision sounds.
+- Victory and defeat sounds.
+
+Use royalty-free or original audio assets only.
+
+Audio must:
+
+- Be optional.
+- Have independent music and effects controls.
+- Respect the device's browser audio restrictions.
+- Start only after appropriate player interaction where required.
+- Be saved according to player settings.
+
+Do not use copyrighted commercial Christmas recordings without permission.
+
+---
+
+13. USER INTERFACE AND USER EXPERIENCE
+
+The entire platform must have a consistent, polished interface.
+
+Design principles
+
+- Mobile-first.
+- Intuitive navigation.
+- Clear visual hierarchy.
+- Large touch-friendly controls.
+- Readable typography.
+- Smooth transitions.
+- Consistent buttons.
+- Clear feedback.
+- Minimal unnecessary screens.
+- Easy return to the main lobby.
+
+Responsive behaviour
+
+The platform must adapt to:
+
+- Portrait mobile screens.
+- Landscape mobile screens.
+- Tablet screens.
+- Desktop screens.
+
+For games that work better in landscape mode, display a clear rotate-device instruction when necessary.
+
+Do not allow important controls to be hidden behind browser navigation or device safe areas.
+
+Accessibility
+
+Where practical:
+
+- Use readable text.
+- Provide sufficient contrast.
+- Avoid relying exclusively on colour to communicate important information.
+- Include clear control instructions.
+- Support keyboard navigation in menus.
+- Provide adjustable sound controls.
+
+---
+
+14. TECHNICAL ARCHITECTURE
+
+Build the application using a modular and maintainable architecture.
+
+Separate the shared platform systems from individual game implementations.
+
+Suggested project structure:
+
+christmas-wonderland/
+│
+├── index.html
+├── package.json
+├── vite.config.js
+│
+├── public/
+│   └── assets/
+│       ├── images/
+│       ├── audio/
+│       ├── fonts/
+│       └── icons/
+│
+└── src/
+├── main.js
+├── game-config.js
+│
+├── core/
+│   ├── game-manager.js
+│   ├── scene-manager.js
+│   ├── audio-manager.js
+│   ├── save-manager.js
+│   └── rewards-manager.js
+│
+├── scenes/
+│   ├── boot-scene.js
+│   ├── preload-scene.js
+│   ├── menu-scene.js
+│   ├── lobby-scene.js
+│   └── settings-scene.js
+│
+├── games/
+│   ├── santa-run/
+│   ├── puzzle-quest/
+│   ├── snowball-showdown/
+│   └── gift-delivery/
+│
+├── ui/
+│   ├── buttons.js
+│   ├── game-cards.js
+│   ├── hud.js
+│   └── notifications.js
+│
+├── systems/
+│   ├── achievements.js
+│   ├── progression.js
+│   └── storage.js
+│
+└── styles/
+└── main.css
+
+You may adjust the structure if a better architecture is necessary, but maintain clear separation between systems.
+
+Technical requirements
+
+- Use reusable components where appropriate.
+- Avoid unnecessary code duplication.
+- Keep individual games independent.
+- Make scene transitions reliable.
+- Prevent memory leaks.
+- Clean up event listeners.
+- Handle missing assets gracefully.
+- Avoid hardcoded device dimensions.
+- Use scalable game layouts.
+- Ensure saved data remains valid across reloads.
+- Include appropriate error handling.
+
+---
+
+15. PERFORMANCE OPTIMISATION
+
+The application must perform well on ordinary Android smartphones, not only high-end computers.
+
+Prioritise:
+
+- Efficient asset loading.
+- Optimised image sizes.
+- Texture atlases where appropriate.
+- Efficient particle systems.
+- Object pooling where useful.
+- Smooth animations.
+- Appropriate frame rates.
+- Responsive touch controls.
+- Low memory consumption.
+
+Provide graphics settings if necessary.
+
+Avoid excessive visual effects that cause lag on mobile devices.
+
+---
+
+16. SAVE SYSTEM
+
+Use local storage to save player progress.
+
+Save:
+
+- Total presents.
+- Best scores.
+- Game statistics.
+- Puzzle level progress.
+- Achievements.
+- Unlocked cosmetic items.
+- Audio settings.
+- Player preferences.
+
+Data must persist after:
+
+- Page refresh.
+- Browser closure.
+- Returning to the application.
+
+Include a confirmation before resetting all saved progress.
+
+Do not collect personal information.
+
+---
+
+17. QUALITY ASSURANCE AND TESTING
+
+Test the application thoroughly.
+
+Check:
+
+- Application loads correctly.
+- Main menu works.
+- Lobby navigation works.
+- Every game card opens the correct game.
+- Each playable game starts correctly.
+- Touch controls work.
+- Keyboard controls work.
+- Game scoring works.
+- Rewards are correctly calculated.
+- Settings work.
+- Local progress is saved.
+- Game-over screens work.
+- Restart buttons work.
+- Return-to-lobby buttons work.
+- Responsive layouts work.
+
+Test on different viewport sizes.
+
+Do not claim that a feature works unless it has actually been implemented and tested.
+
+If a feature cannot be completed, identify it clearly rather than presenting a non-functional placeholder as a finished feature.
+
+---
+
+18. DEVELOPMENT STRATEGY
+
+IMPORTANT: Do not attempt to generate the entire application and all four complete games in one uncontrolled development operation.
+
+Develop the project in carefully managed phases.
+
+PHASE 1: FOUNDATION
+
+Build:
+
+- Project structure.
+- Application entry point.
+- Phaser 3 configuration.
+- Loading screen.
+- Main menu.
+- Christmas Wonderland lobby.
+- Four game attraction cards.
+- Navigation.
+- Settings screen.
+- Responsive layout.
+- Initial visual identity.
+
+At this stage, the four games may be marked as Coming Soon until their gameplay is implemented.
+
+The foundation must run successfully in the live preview.
+
+PHASE 2: SANTA'S CHRISTMAS RUN
+
+Implement the complete endless runner.
+
+Test all movement, collisions, scoring, collectibles, power-ups, game-over and restart mechanics.
+
+PHASE 3: CHRISTMAS PUZZLE QUEST
+
+Implement the complete match-three puzzle game.
+
+Test matching logic, swapping, special combinations, level objectives, scoring and progression.
+
+PHASE 4: SNOWBALL SHOWDOWN
+
+Implement the complete single-player snowball battle.
+
+Test player movement, aiming, throwing, opponent AI, collisions, power-ups and scoring.
+
+PHASE 5: SANTA'S GIFT DELIVERY
+
+Implement the complete gift delivery game.
+
+Test navigation, gift collection, delivery destinations, timer, scoring and difficulty progression.
+
+PHASE 6: SHARED SYSTEMS
+
+Integrate:
+
+- Shared present currency.
+- Player statistics.
+- Achievements.
+- Local save system.
+- Audio controls.
+- Cosmetic unlocks.
+
+PHASE 7: FINAL POLISH
+
+Improve:
+
+- Graphics.
+- Animations.
+- Particle effects.
+- Sound design.
+- Scene transitions.
+- Mobile responsiveness.
+- Performance.
+- User experience.
+
+PHASE 8: FINAL TESTING AND DEPLOYMENT
+
+Run the application through a complete testing process.
+
+Fix all critical bugs.
+
+Prepare the application for free static web hosting, such as Netlify, using the appropriate production build.
+
+---
+
+19. DEVELOPMENT RULES
+
+Follow these rules throughout the project:
+
+1. Do not replace the entire project when making incremental improvements.
+2. Preserve working code.
+3. Do not remove existing functionality without a clear reason.
+4. Do not introduce unnecessary frameworks.
+5. Do not mix different game engines.
+6. Do not use paid APIs or services.
+7. Do not create fake buttons or decorative controls that appear functional but do nothing.
+8. Do not mark unfinished games as playable.
+9. Do not use generic placeholder graphics as the final visual identity.
+10. Do not sacrifice gameplay quality for decorative effects.
+11. Do not compromise mobile usability.
+12. Keep the project modular and easy to maintain.
+13. Verify changes before moving to the next development phase.
+14. Explain any important technical decisions.
+15. Ask for clarification only when an essential requirement is genuinely ambiguous.
+
+If you need to use temporary placeholder assets during development, clearly identify them and replace them with suitable free or original assets before final release.
+
+---
+
+20. FIRST TASK – START BUILDING CHRISTMAS WONDERLAND
+
+Begin by analysing the complete project requirements.
+
+Then implement PHASE 1 only.
+
+Your immediate objective is to create a working, visually impressive Christmas Wonderland foundation.
+
+The first version must contain:
+
+1. A branded loading screen.
+2. An attractive welcome screen.
+3. A working PLAY button.
+4. A magical Christmas village lobby.
+5. Four visually distinct game attractions.
+6. Navigation between the main menu and lobby.
+7. A functional settings screen.
+8. Responsive mobile and desktop layouts.
+9. A working Phaser 3 application foundation.
+10. Clear Coming Soon labels for games that have not yet been implemented.
+
+Make the first impression exceptional.
+
+The application should feel like entering a magical Christmas gaming world.
+
+Do not stop at writing a plan or explaining how you would build it. Actually generate the initial application and make sure it runs in the live preview.
+
+After completing Phase 1:
+
+- Explain what you created.
+- Explain the project structure.
+- Identify what is functional.
+- Identify what is not yet implemented.
+- Tell me how to test the application on Android.
+- Recommend the exact next development prompt for Phase 2.
+
+FINAL PRODUCT GOAL:
+
+Create an entertaining, visually immersive, high-quality Christmas gaming arcade that brings together four different games in one magical world.
+
+Christmas Wonderland should be easy to enter, exciting to explore, enjoyable to play, and rewarding to revisit.
+
+Build it with the quality, attention to detail, and polish expected of a professional casual gaming product.

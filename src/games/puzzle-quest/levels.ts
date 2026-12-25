@@ -1,0 +1,157 @@
+import type { LevelConfig, PieceKind } from '@/src/games/puzzle-quest/types';
+
+export const ALL_PIECE_KINDS: PieceKind[] = [
+  'red-ornament',
+  'green-ornament',
+  'snowflake',
+  'star',
+  'candy-cane',
+  'present',
+];
+
+export const PIECE_LABELS: Record<PieceKind, string> = {
+  'red-ornament': 'Red Ornaments',
+  'green-ornament': 'Green Ornaments',
+  snowflake: 'Snowflakes',
+  star: 'Golden Stars',
+  'candy-cane': 'Candy Canes',
+  present: 'Presents',
+};
+
+export const PUZZLE_LEVELS: LevelConfig[] = [
+  {
+    levelNumber: 1,
+    title: 'Candlelight Warmup',
+    rows: 7,
+    cols: 7,
+    moves: 18,
+    starThresholds: [700, 1300, 2100],
+    rewardPresents: 20,
+    objectives: [
+      { type: 'collect', piece: 'red-ornament', target: 12 },
+      { type: 'score', target: 700 },
+    ],
+    cutouts: [],
+  },
+  {
+    levelNumber: 2,
+    title: 'Frosty Window',
+    rows: 7,
+    cols: 7,
+    moves: 20,
+    starThresholds: [1100, 1900, 2900],
+    rewardPresents: 25,
+    objectives: [
+      { type: 'collect', piece: 'snowflake', target: 15 },
+      { type: 'score', target: 1100 },
+    ],
+    cutouts: [],
+  },
+  {
+    levelNumber: 3,
+    title: 'Toyshop Ribbon',
+    rows: 8,
+    cols: 8,
+    moves: 20,
+    starThresholds: [1600, 2600, 3800],
+    rewardPresents: 30,
+    objectives: [
+      { type: 'collect', piece: 'present', target: 14 },
+      { type: 'collect', piece: 'candy-cane', target: 12 },
+    ],
+    cutouts: [],
+  },
+  {
+    levelNumber: 4,
+    title: 'Starlight Tree',
+    rows: 8,
+    cols: 8,
+    moves: 22,
+    starThresholds: [2200, 3400, 4800],
+    rewardPresents: 35,
+    objectives: [
+      { type: 'collect', piece: 'star', target: 16 },
+      { type: 'collect', piece: 'green-ornament', target: 16 },
+    ],
+    cutouts: [],
+  },
+  {
+    levelNumber: 5,
+    title: 'Snowman Courtyard',
+    rows: 8,
+    cols: 8,
+    moves: 22,
+    starThresholds: [2500, 3900, 5400],
+    rewardPresents: 40,
+    objectives: [
+      { type: 'collect', piece: 'red-ornament', target: 18 },
+      { type: 'collect', piece: 'snowflake', target: 18 },
+    ],
+    cutouts: [
+      { row: 0, col: 0 },
+      { row: 0, col: 7 },
+      { row: 7, col: 0 },
+      { row: 7, col: 7 },
+    ],
+  },
+  {
+    levelNumber: 6,
+    title: 'Candy Lane',
+    rows: 8,
+    cols: 8,
+    moves: 24,
+    starThresholds: [3000, 4500, 6200],
+    rewardPresents: 45,
+    objectives: [
+      { type: 'collect', piece: 'candy-cane', target: 20 },
+      { type: 'collect', piece: 'present', target: 18 },
+    ],
+    cutouts: [
+      { row: 0, col: 0 },
+      { row: 0, col: 1 },
+      { row: 0, col: 6 },
+      { row: 0, col: 7 },
+      { row: 7, col: 0 },
+      { row: 7, col: 7 },
+    ],
+  },
+  {
+    levelNumber: 7,
+    title: 'North Pole Vault',
+    rows: 8,
+    cols: 8,
+    moves: 24,
+    starThresholds: [3600, 5200, 7000],
+    rewardPresents: 50,
+    objectives: [
+      { type: 'collect', piece: 'green-ornament', target: 20 },
+      { type: 'collect', piece: 'star', target: 20 },
+    ],
+    cutouts: [
+      { row: 3, col: 3 },
+      { row: 3, col: 4 },
+      { row: 4, col: 3 },
+      { row: 4, col: 4 },
+    ],
+  },
+  {
+    levelNumber: 8,
+    title: 'Grand Eve Finale',
+    rows: 8,
+    cols: 8,
+    moves: 26,
+    starThresholds: [4500, 6400, 8600],
+    rewardPresents: 75,
+    objectives: [
+      { type: 'collect', piece: 'red-ornament', target: 20 },
+      { type: 'collect', piece: 'snowflake', target: 20 },
+      { type: 'collect', piece: 'present', target: 20 },
+    ],
+    cutouts: [
+      { row: 0, col: 0 },
+      { row: 0, col: 7 },
+      { row: 7, col: 0 },
+      { row: 7, col: 7 },
+    ],
+  },
+];

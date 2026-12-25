@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-midnight: #0A1726;
+  --color-pine: #0E2D24;
+  --color-frost-slate: #112438;
+  --color-festive-red: #C82832;
+  --color-festive-red-hover: #DC353F;
+  --color-lantern-gold: #F4C152;
+  --color-ice-blue: #8ECAE6;
+  --color-snow-white: #F8FAFC;
+  --color-soft-cream: #F5EEDD;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: #0A1726;
+    color: #F8FAFC;
+    overflow-x: hidden;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #F4C152;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-top {
+  padding-top: max(1rem, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Custom accessible range slider */
+input[type="range"].cw-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(248, 250, 252, 0.2);
+  cursor: pointer;
+}
+
+input[type="range"].cw-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #F4C152;
+  border: 2px solid #0A1726;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].cw-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].cw-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #F4C152;
+  border: 2px solid #0A1726;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Subtle compositor-only animations */
+@keyframes cw-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cw-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: cw-fade-up 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-scale-in {
+  animation: cw-scale-in 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-scale-in {
+    animation: none !important;
+  }
+}
+
+/* Subtle scrollbars for modals and lobby */
+.cw-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(244, 193, 82, 0.35) transparent;
+}
+
+.cw-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cw-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cw-scroll::-webkit-scrollbar-thumb {
+  background: rgba(244, 193, 82, 0.35);
+  border-radius: 9999px;
+}

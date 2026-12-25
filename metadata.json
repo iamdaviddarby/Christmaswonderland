@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Wonderland",
+  "description": "A festive 2.5D browser-based Christmas games arcade built with Phaser 3 featuring four seasonal mini-games, shared presents, and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
